@@ -1,0 +1,4 @@
+Partition,Rows,Share
+train,12384,0.6
+val,4128,0.2
+test,4128,0.2

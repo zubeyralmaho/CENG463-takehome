@@ -1,0 +1,15 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\caption{Permutation importance of the five correlated macro-economic indicators (emp.var.rate, cons.price.idx, cons.conf.idx, euribor3m, nr.employed): individually vs permuted jointly (validation PR-AUC drop, 10 repeats).}
+\label{tab:q4_group_permutation}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrrr}
+\toprule
+\textbf{Model} & \textbf{Val PR-AUC} & \textbf{Sum of individual drops} & \textbf{Largest individual drop} & \textbf{Joint drop (5 permuted together)} & \textbf{Joint s.d.} \\
+\midrule
+RandomForest & 0.4732 & 0.1178 & 0.0481 & 0.2819 & 0.0078 \\
+GradBoost & 0.4782 & 0.2261 & 0.1366 & 0.3049 & 0.0066 \\
+\bottomrule
+\end{tabular}}
+\end{table}

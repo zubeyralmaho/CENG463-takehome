@@ -1,0 +1,15 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\caption{Random vs chronological split of the development data (training + validation partitions only; test untouched). LogReg (C=1, balanced).}
+\label{tab:q1_temporal_check}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrrrrrr}
+\toprule
+\textbf{Split of dev data} & \textbf{Train rows} & \textbf{Eval rows} & \textbf{Train pos. rate} & \textbf{Eval pos. rate} & \textbf{Accuracy} & \textbf{Macro-F1} & \textbf{ROC-AUC} & \textbf{PR-AUC} \\
+\midrule
+random (stratified) 75/25 & 24{,}705 & 8{,}235 & 0.113 & 0.113 & 0.829 & 0.673 & 0.781 & 0.445 \\
+chronological 75/25 & 24{,}705 & 8{,}235 & 0.063 & 0.261 & 0.283 & 0.243 & 0.724 & 0.494 \\
+\bottomrule
+\end{tabular}}
+\end{table}

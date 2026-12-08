@@ -1,0 +1,17 @@
+Weight scenario,Winner,Score,Runner-up,Margin
+default weights,RandomForest,0.7030270205316385,LogReg,0.10317372463855723
+performance x0.5,NaiveBayes,0.6751822306495722,LogReg,0.018926448152684627
+performance x2,RandomForest,0.7800200152086211,LogReg,0.2491030918313032
+robustness x0.5,RandomForest,0.6700300228129317,LogReg,0.023128717490923822
+robustness x2,RandomForest,0.7525225171096986,NaiveBayes,0.12377006288994041
+interpretability x0.5,RandomForest,0.7600292113855552,LogReg,0.19262024285249435
+interpretability x2,LogReg,0.6520463442548532,RandomForest,0.04071850031429802
+training_cost x0.5,RandomForest,0.7071273307210129,LogReg,0.12711570505473502
+training_cost x2,RandomForest,0.6959446665681732,LogReg,0.061819394828795504
+inference_cost x0.5,RandomForest,0.7099328771359599,LogReg,0.1311399340906112
+inference_cost x2,RandomForest,0.6910987227605374,LogReg,0.05486845376682714
+implementation_complexity x0.5,RandomForest,0.7224845830157597,LogReg,0.143691639970411
+implementation_complexity x2,RandomForest,0.6694185035136107,LogReg,0.033188234519900495
+equal weights,LogReg,0.7478703500469424,NaiveBayes,0.04655945355195823
+performance only,RandomForest,1.0,GradBoost,0.11446420854146688
+performance + robustness + interpretability,RandomForest,0.7857142857142856,AdaBoost,0.23789752415060517

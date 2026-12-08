@@ -1,0 +1,15 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Control experiment: an added N(0,1) noise column (no relation to the target).}
+\label{tab:q4_noise_importance}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrrr}
+\toprule
+\textbf{Model} & \textbf{MDI of noise} & \textbf{MDI rank} & \textbf{\# features} & \textbf{Perm. drop PR-AUC} & \textbf{Perm. rank} \\
+\midrule
+RandomForest & 0.0330 & 9 & 20 & 0.0008 & 12 \\
+GradBoost & 0.0481 & 5 & 20 & -0.0014 & 20 \\
+\bottomrule
+\end{tabular}}
+\end{table}

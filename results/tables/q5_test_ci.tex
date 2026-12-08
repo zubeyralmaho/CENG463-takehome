@@ -1,0 +1,15 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Bootstrap 95\% intervals on the test partition (10,000 resamples of test calls; descriptive, not used for any decision).}
+\label{tab:q5_test_ci}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrr}
+\toprule
+\textbf{Quantity} & \textbf{Point estimate} & \textbf{95\% CI low} & \textbf{95\% CI high} \\
+\midrule
+Test Macro-F1 of RandomForest & 0.7010 & 0.6864 & 0.7155 \\
+Delta Macro-F1 RandomForest - GradBoost & 0.0020 & -0.0030 & 0.0071 \\
+\bottomrule
+\end{tabular}}
+\end{table}

@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+dist/
+run_all.log
+report/*.aux
+report/*.log
+report/*.out
+report/*.toc
+report/*.bbl
+report/*.blg
+# course material and private notes (not part of the public repository)
+CENG463_Fall_2026_27_TakeHome.pdf
+TODO_HANDOVER.md

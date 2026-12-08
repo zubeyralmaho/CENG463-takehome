@@ -1,0 +1,34 @@
+% Experimental-protocol diagram (Q1e). Compiled as part of main.tex.
+\begin{tikzpicture}[
+  node distance=5mm and 6mm,
+  box/.style={draw=black!55, rounded corners=2pt, fill=#1, align=center, font=\scriptsize,
+              minimum height=8mm, text width=27mm, inner sep=2pt},
+  box/.default=white,
+  arr/.style={-{Stealth[length=2mm]}, draw=black!60, thick},
+  lock/.style={box=red!8, draw=red!60!black, thick}]
+  \node[box=black!4] (raw) {Raw CSV (UCI)\\41,188 calls, 21 columns};
+  \node[box=black!4, right=of raw] (clean) {Stateless cleaning only:\\drop 12 exact duplicates,\\pdays 999 $\to$ NaN,\\exclude \texttt{duration}};
+  \node[box=black!4, right=of clean] (split) {Stratified split\\seed 463, 60/20/20\\(indices saved)};
+  \node[box=blue!8, below=9mm of raw] (train) {Training partition\\24,705 rows};
+  \node[box=orange!10, below=9mm of clean] (val) {Validation partition\\8,235 rows};
+  \node[lock, below=9mm of split] (test) {Test partition\\8,236 rows\\\textbf{locked}};
+  \node[box=blue!8, below=of train] (cv) {5-fold stratified CV\\pipeline refitted per fold\\(impute, scale, encode, bin)};
+  \node[box=blue!8, below=of cv] (sel) {Select config per family\\by mean CV PR-AUC;\\threshold by inner CV\\(max Macro-F1)};
+  \node[box=orange!10, below=of val] (diag) {Refit on training;\\validation diagnostics:\\errors, importance};
+  \node[box=orange!10, below=of diag] (rob) {Q5: fresh-seed CV, robustness,\\paired bootstrap, MCDA};
+  \node[box=black!4, right=of rob] (frozen) {Frozen candidates +\\selection rule\\(\texttt{q5\_frozen.json})};
+  \node[lock, below=of frozen] (final) {Refit on train+val;\\\textbf{single} test evaluation};
+  \draw[arr] (raw) -- (clean);
+  \draw[arr] (clean) -- (split);
+  \draw[arr] (split.south) -- ++(0,-3mm) -| (train.north);
+  \draw[arr] (split.south) -- ++(0,-3mm) -| (val.north);
+  \draw[arr] (split) -- (test);
+  \draw[arr] (train) -- (cv);
+  \draw[arr] (cv) -- (sel);
+  \draw[arr] (sel) -- (diag);
+  \draw[arr] (val) -- (diag);
+  \draw[arr] (diag) -- (rob);
+  \draw[arr] (rob) -- (frozen);
+  \draw[arr] (frozen) -- (final);
+  \draw[arr, dashed, red!60!black] (test.east) -- ++(4mm,0) |- (final.east);
+\end{tikzpicture}

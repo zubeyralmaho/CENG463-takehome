@@ -1,0 +1,19 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Coverage of rare categorical levels over 1000 split seeds (target stratification only).}
+\label{tab:q1_rare_levels}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrr}
+\toprule
+\textbf{Level} & \textbf{Rows} & \textbf{Method} & \textbf{P(absent from train)} & \textbf{P(unseen level at val/test)} \\
+\midrule
+education=illiterate & 18 & stratified & 0.000 & 0.000 \\
+default=yes & 3 & stratified & 0.070 & 0.070 \\
+month=dec & 182 & stratified & 0.000 & 0.000 \\
+education=illiterate & 18 & random & 0.000 & 0.000 \\
+default=yes & 3 & random & 0.059 & 0.059 \\
+month=dec & 182 & random & 0.000 & 0.000 \\
+\bottomrule
+\end{tabular}}
+\end{table}

@@ -1,0 +1,2 @@
+Public GitHub / Colab link (also put it in report/main.tex, \repolink):
+https://github.com/zubeyralmaho/CENG463-takehome

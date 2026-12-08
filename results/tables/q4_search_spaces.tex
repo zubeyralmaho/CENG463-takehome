@@ -1,0 +1,32 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\caption{Q4 search spaces (same 5-fold CV protocol and selection metric, PR-AUC, as Q2; boosting ensemble sizes are scored from staged predictions).}
+\label{tab:q4_search_spaces}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{llp{8cm}}
+\toprule
+\textbf{Model} & \textbf{Hyper-parameter} & \textbf{Values searched} \\
+\midrule
+DecisionTree & criterion & gini, entropy \\
+DecisionTree & max\_depth & 3, 4, 5, 6, 8, 10, 12, 15, None \\
+DecisionTree & min\_samples\_leaf & 1, 5, 10, 20, 50, 100 \\
+DecisionTree & ccp\_alpha & 0.0, 0.0001, 0.0003, 0.001 \\
+DecisionTree & class\_weight & None, balanced \\
+RandomForest & n\_estimators & 150 \\
+RandomForest & max\_depth & 4, 6, 8, 12, 16, None \\
+RandomForest & max\_features & sqrt, 0.3, 0.6 \\
+RandomForest & min\_samples\_leaf & 1, 5, 20 \\
+RandomForest & class\_weight & None, balanced\_subsample \\
+AdaBoost & n\_estimators & 10, 25, 50, 100, 200, 400, 700 \\
+AdaBoost & learning\_rate & 0.03, 0.1, 0.3, 1.0 \\
+AdaBoost & base\_depth & 1, 2, 3, 4 \\
+AdaBoost & balanced & False, True \\
+GradBoost & n\_estimators & 25, 50, 100, 200, 400, 700 \\
+GradBoost & learning\_rate & 0.01, 0.03, 0.1, 0.3 \\
+GradBoost & max\_depth & 2, 3, 4, 5 \\
+GradBoost & subsample & 0.8 \\
+GradBoost & balanced & False, True \\
+\bottomrule
+\end{tabular}}
+\end{table}

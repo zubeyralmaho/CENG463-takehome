@@ -1,0 +1,17 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Validation-partition results of the selected configurations, each refitted on the training partition with its decision threshold chosen by 5-fold CV on the training partition (max Macro-F1). ROC-AUC/PR-AUC are threshold-free.}
+\label{tab:q2_validation}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrrrrrr}
+\toprule
+\textbf{Model} & \textbf{Threshold} & \textbf{Accuracy} & \textbf{Macro-F1} & \textbf{Balanced acc.} & \textbf{ROC-AUC} & \textbf{PR-AUC} & \textbf{Fit (s)} & \textbf{Inference (s)} \\
+\midrule
+Dummy & 0.500 & 0.887 & 0.470 & 0.500 & 0.500 & 0.113 & 0.142 & 0.023 \\
+LogReg & 0.230 & 0.880 & 0.719 & 0.734 & 0.798 & 0.464 & 0.129 & 0.017 \\
+NaiveBayes & 0.900 & 0.876 & 0.716 & 0.736 & 0.794 & 0.446 & 0.126 & 0.031 \\
+kNN & 0.220 & 0.875 & 0.715 & 0.735 & 0.795 & 0.453 & 0.097 & 2.182 \\
+\bottomrule
+\end{tabular}}
+\end{table}

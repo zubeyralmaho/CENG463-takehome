@@ -1,0 +1,27 @@
+{
+  "_note": "STUDENT: review and justify every value in this file in the report (Q5d). The code only applies these choices; the defaults below are placeholders following the rubric, not conclusions.",
+  "criteria": {
+    "performance": {"source": "mean 5-fold CV Macro-F1 of the deployed model (fresh fold seed, nested threshold tuning)", "direction": "max", "scale": "linear"},
+    "robustness": {"source": "mean Macro-F1 retention (corrupted / clean) over missing-value severities", "direction": "max", "scale": "linear"},
+    "interpretability": {"source": "ordinal score from rubric below", "direction": "max", "scale": "linear"},
+    "training_cost": {"source": "refit time on the training partition (s)", "direction": "min", "scale": "log"},
+    "inference_cost": {"source": "prediction time per 1,000 validation rows (ms)", "direction": "min", "scale": "log"},
+    "implementation_complexity": {"source": "ordinal score from rubric below", "direction": "min", "scale": "linear"}
+  },
+  "weights": {
+    "performance": 0.35,
+    "robustness": 0.20,
+    "interpretability": 0.15,
+    "training_cost": 0.10,
+    "inference_cost": 0.10,
+    "implementation_complexity": 0.10
+  },
+  "interpretability_rubric": "5 = whole model readable by a person (coefficients / shallow rules); 3 = per-feature evidence readable but not the whole decision; 1 = only post-hoc explanations",
+  "interpretability": {
+    "LogReg": 5, "NaiveBayes": 4, "kNN": 2, "DecisionTree": 4, "RandomForest": 1, "AdaBoost": 2, "GradBoost": 1
+  },
+  "complexity_rubric": "1 = single standard estimator, few hyper-parameters; 3 = ensemble or wrapper with several interacting hyper-parameters; 5 = many interacting hyper-parameters and custom training logic",
+  "implementation_complexity": {
+    "LogReg": 1, "NaiveBayes": 2, "kNN": 2, "DecisionTree": 1, "RandomForest": 3, "AdaBoost": 4, "GradBoost": 4
+  }
+}

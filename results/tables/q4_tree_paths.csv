@@ -1,0 +1,9 @@
+Leaf,Path,Train n,Train yes-rate,Val n,Val yes-rate,Predicted
+3,nr.employed <= 5.09e+03 AND missingindicator_pdays <= 0.5 AND nr.employed <= 5.02e+03,584,0.7414383561643836,204,0.7303921568627451,yes
+4,nr.employed <= 5.09e+03 AND missingindicator_pdays <= 0.5 AND nr.employed > 5.02e+03,168,0.5714285714285714,45,0.5555555555555556,yes
+6,nr.employed <= 5.09e+03 AND missingindicator_pdays > 0.5 AND contact_telephone <= 0.5,1894,0.3833157338965153,592,0.42905405405405406,no
+7,nr.employed <= 5.09e+03 AND missingindicator_pdays > 0.5 AND contact_telephone > 0.5,361,0.2188365650969529,114,0.2543859649122807,no
+10,nr.employed > 5.09e+03 AND cons.conf.idx <= -46.6 AND euribor3m <= 1.37,182,0.4835164835164835,45,0.3333333333333333,no
+11,nr.employed > 5.09e+03 AND cons.conf.idx <= -46.6 AND euribor3m > 1.37,1466,0.18758526603001363,483,0.16356107660455488,no
+13,nr.employed > 5.09e+03 AND cons.conf.idx > -46.6 AND month_oct <= 0.5,20006,0.05283414975507348,6738,0.05491243692490353,no
+14,nr.employed > 5.09e+03 AND cons.conf.idx > -46.6 AND month_oct > 0.5,44,0.6590909090909091,14,0.5,yes

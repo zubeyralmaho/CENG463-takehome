@@ -1,0 +1,21 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\caption{Validation Macro-F1 under missing values (mean of 5 corruption draws; identical corrupted inputs for every model). MCAR masking of all 19 inputs.}
+\label{tab:q5_robust_missing}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+\textbf{Model} & \textbf{rate=0} & \textbf{rate=0.05} & \textbf{rate=0.1} & \textbf{rate=0.2} & \textbf{rate=0.3} & \textbf{rate=0.5} \\
+\midrule
+Dummy & 0.470 & 0.470 & 0.470 & 0.470 & 0.470 & 0.470 \\
+LogReg & 0.719 & 0.699 & 0.679 & 0.649 & 0.626 & 0.596 \\
+NaiveBayes & 0.716 & 0.715 & 0.712 & 0.702 & 0.686 & 0.628 \\
+kNN & 0.715 & 0.711 & 0.711 & 0.695 & 0.673 & 0.606 \\
+DecisionTree & 0.715 & 0.691 & 0.673 & 0.636 & 0.608 & 0.579 \\
+RandomForest & 0.724 & 0.722 & 0.718 & 0.706 & 0.694 & 0.647 \\
+AdaBoost & 0.723 & 0.712 & 0.702 & 0.674 & 0.643 & 0.576 \\
+GradBoost & 0.722 & 0.710 & 0.699 & 0.660 & 0.616 & 0.538 \\
+\bottomrule
+\end{tabular}}
+\end{table}

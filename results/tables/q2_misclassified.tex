@@ -1,0 +1,33 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\caption{The 10 most confident false negatives and false positives of the finalised candidate (LogReg) on the validation partition (pdays: NaN = never contacted).}
+\label{tab:q2_misclassified}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrrrrrrrrrrr}
+\toprule
+\textbf{val\_row} & \textbf{type} & \textbf{age} & \textbf{job} & \textbf{contact} & \textbf{month} & \textbf{poutcome} & \textbf{pdays} & \textbf{previous} & \textbf{campaign} & \textbf{euribor3m} & \textbf{nr.employed} & \textbf{y\_true} & \textbf{p\_yes} \\
+\midrule
+324 & FN & 32.000 & unknown & telephone & may & nonexistent & -- & 0.000 & 4.000 & 4.855 & 5191.000 & 1 & 0.015 \\
+3{,}623 & FN & 50.000 & admin. & telephone & jul & nonexistent & -- & 0.000 & 17.000 & 4.962 & 5228.100 & 1 & 0.015 \\
+3{,}584 & FN & 51.000 & services & telephone & jul & nonexistent & -- & 0.000 & 3.000 & 4.962 & 5228.100 & 1 & 0.019 \\
+84 & FN & 28.000 & unknown & telephone & may & nonexistent & -- & 0.000 & 1.000 & 4.857 & 5191.000 & 1 & 0.020 \\
+1{,}192 & FN & 41.000 & unemployed & telephone & may & nonexistent & -- & 0.000 & 4.000 & 4.857 & 5191.000 & 1 & 0.020 \\
+4{,}312 & FN & 58.000 & unknown & cellular & aug & nonexistent & -- & 0.000 & 10.000 & 4.963 & 5228.100 & 1 & 0.020 \\
+867 & FN & 52.000 & services & telephone & may & nonexistent & -- & 0.000 & 5.000 & 4.858 & 5191.000 & 1 & 0.021 \\
+3{,}697 & FN & 44.000 & blue-collar & telephone & jul & nonexistent & -- & 0.000 & 11.000 & 4.961 & 5228.100 & 1 & 0.021 \\
+29 & FN & 45.000 & blue-collar & telephone & may & nonexistent & -- & 0.000 & 1.000 & 4.857 & 5191.000 & 1 & 0.021 \\
+3{,}276 & FN & 29.000 & admin. & telephone & jul & nonexistent & -- & 0.000 & 8.000 & 4.960 & 5228.100 & 1 & 0.022 \\
+7{,}884 & FP & 33.000 & self-employed & cellular & mar & success & 11.000 & 1.000 & 1.000 & 0.644 & 5008.700 & 0 & 0.865 \\
+7{,}885 & FP & 37.000 & technician & cellular & mar & success & 9.000 & 1.000 & 1.000 & 0.644 & 5008.700 & 0 & 0.854 \\
+7{,}873 & FP & 39.000 & admin. & cellular & mar & success & 13.000 & 1.000 & 1.000 & 0.650 & 5008.700 & 0 & 0.852 \\
+8{,}026 & FP & 37.000 & admin. & cellular & jul & success & 6.000 & 3.000 & 2.000 & 0.790 & 4991.600 & 0 & 0.836 \\
+7{,}588 & FP & 25.000 & admin. & cellular & sep & success & 1.000 & 1.000 & 1.000 & 0.809 & 5017.500 & 0 & 0.810 \\
+8{,}071 & FP & 35.000 & admin. & cellular & jul & success & 3.000 & 4.000 & 2.000 & 0.889 & 4991.600 & 0 & 0.809 \\
+8{,}079 & FP & 41.000 & admin. & cellular & jul & success & 6.000 & 3.000 & 7.000 & 0.896 & 4991.600 & 0 & 0.805 \\
+7{,}683 & FP & 34.000 & management & cellular & oct & success & 2.000 & 1.000 & 1.000 & 0.739 & 5017.500 & 0 & 0.794 \\
+8{,}183 & FP & 63.000 & admin. & cellular & oct & success & 6.000 & 1.000 & 2.000 & 0.987 & 4963.600 & 0 & 0.789 \\
+7{,}874 & FP & 46.000 & admin. & telephone & mar & success & 3.000 & 1.000 & 1.000 & 0.650 & 5008.700 & 0 & 0.786 \\
+\bottomrule
+\end{tabular}}
+\end{table}

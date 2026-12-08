@@ -1,0 +1,4 @@
+Procedure,CV macro_f1,CV roc_auc,CV pr_auc,Val macro_f1,Val roc_auc,Val pr_auc
+VALID: without duration,0.679 +/- 0.010,0.794 +/- 0.011,0.454 +/- 0.025,0.6809208010015184,0.8001257503433175,0.462004717539733
+INVALID: with post-outcome 'duration',0.750 +/- 0.008,0.937 +/- 0.003,0.594 +/- 0.015,0.7616689472588076,0.9383659622563153,0.5851438102890044
+"INVALID model, duration unavailable at prediction time",--,--,--,0.7186178716029463,0.7924884115609501,0.44373236347900114

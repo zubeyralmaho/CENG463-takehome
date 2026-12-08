@@ -1,0 +1,21 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\caption{Validation Macro-F1 under numeric noise (mean of 5 corruption draws; identical corrupted inputs for every model). Numeric noise: Gaussian with s.d. = sigma x training s.d. of each numeric input.}
+\label{tab:q5_robust_noise}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrrr}
+\toprule
+\textbf{Model} & \textbf{sigma=0} & \textbf{sigma=0.1} & \textbf{sigma=0.25} & \textbf{sigma=0.5} & \textbf{sigma=1} \\
+\midrule
+Dummy & 0.470 & 0.470 & 0.470 & 0.470 & 0.470 \\
+LogReg & 0.719 & 0.711 & 0.686 & 0.610 & 0.520 \\
+NaiveBayes & 0.716 & 0.657 & 0.633 & 0.619 & 0.598 \\
+kNN & 0.715 & 0.714 & 0.713 & 0.712 & 0.705 \\
+DecisionTree & 0.715 & 0.647 & 0.607 & 0.558 & 0.500 \\
+RandomForest & 0.724 & 0.706 & 0.668 & 0.650 & 0.632 \\
+AdaBoost & 0.723 & 0.710 & 0.693 & 0.686 & 0.667 \\
+GradBoost & 0.722 & 0.711 & 0.685 & 0.665 & 0.634 \\
+\bottomrule
+\end{tabular}}
+\end{table}

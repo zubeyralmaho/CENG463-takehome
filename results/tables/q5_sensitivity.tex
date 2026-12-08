@@ -1,0 +1,29 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\caption{Sensitivity of the selected model to the criteria weights.}
+\label{tab:q5_sensitivity}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrr}
+\toprule
+\textbf{Weight scenario} & \textbf{Winner} & \textbf{Score} & \textbf{Runner-up} & \textbf{Margin} \\
+\midrule
+default weights & RandomForest & 0.703 & LogReg & 0.103 \\
+performance x0.5 & NaiveBayes & 0.675 & LogReg & 0.019 \\
+performance x2 & RandomForest & 0.780 & LogReg & 0.249 \\
+robustness x0.5 & RandomForest & 0.670 & LogReg & 0.023 \\
+robustness x2 & RandomForest & 0.753 & NaiveBayes & 0.124 \\
+interpretability x0.5 & RandomForest & 0.760 & LogReg & 0.193 \\
+interpretability x2 & LogReg & 0.652 & RandomForest & 0.041 \\
+training\_cost x0.5 & RandomForest & 0.707 & LogReg & 0.127 \\
+training\_cost x2 & RandomForest & 0.696 & LogReg & 0.062 \\
+inference\_cost x0.5 & RandomForest & 0.710 & LogReg & 0.131 \\
+inference\_cost x2 & RandomForest & 0.691 & LogReg & 0.055 \\
+implementation\_complexity x0.5 & RandomForest & 0.722 & LogReg & 0.144 \\
+implementation\_complexity x2 & RandomForest & 0.669 & LogReg & 0.033 \\
+equal weights & LogReg & 0.748 & NaiveBayes & 0.047 \\
+performance only & RandomForest & 1.000 & GradBoost & 0.114 \\
+performance + robustness + interpretability & RandomForest & 0.786 & AdaBoost & 0.238 \\
+\bottomrule
+\end{tabular}}
+\end{table}

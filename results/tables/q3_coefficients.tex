@@ -1,0 +1,29 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\caption{Standardised coefficients (USD per one training s.d. of the predictor) fitted on the full training partition; alpha in brackets ('min' = CV-optimal, '1-SE' = largest alpha within one standard error).}
+\label{tab:q3_coefficients}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrrr}
+\toprule
+\textbf{Feature} & \textbf{OLS} & \textbf{Ridge min (0.178)} & \textbf{Ridge 1-SE (316)} & \textbf{Lasso min (0.562)} & \textbf{Lasso 1-SE (1e+03)} \\
+\midrule
+longitude & -50,005 & -50,003 & -33,327 & -49,995 & -29,638 \\
+latitude & -51,417 & -51,417 & -34,780 & -51,409 & -30,572 \\
+housing\_median\_age & 15,163 & 15,165 & 15,535 & 15,162 & 14,959 \\
+total\_rooms & -12,329 & -12,320 & -5,748 & -12,318 & -0 \\
+total\_bedrooms & 29,023 & 29,030 & 22,939 & 29,016 & 17,868 \\
+population & -42,727 & -42,725 & -35,498 & -42,724 & -34,689 \\
+households & 31,997 & 31,979 & 24,982 & 31,990 & 23,355 \\
+median\_income & 74,549 & 74,545 & 72,254 & 74,546 & 71,639 \\
+missingindicator\_total\_bedrooms & 786 & 786 & 583 & 785 & 0 \\
+ocean\_proximity\_INLAND & -39,630 & -39,636 & -45,275 & -39,635 & -51,723 \\
+ocean\_proximity\_NEAR BAY & -2,870 & -2,872 & 2,458 & -2,860 & 0 \\
+ocean\_proximity\_NEAR OCEAN & 5,732 & 5,726 & 8,848 & 5,729 & 981 \\
+ocean\_proximity\_infrequent\_sklearn & 186,627 & 178,672 & 2,421 & 184,887 & 0 \\
+\# zero coefficients & 0 & 0 & 0 & 0 & 4 \\
+L1 norm & 542,856 & 534,874 & 304,648 & 541,056 & 275,424 \\
+L2 norm & 226,313 & 219,795 & 111,203 & 224,872 & 109,148 \\
+\bottomrule
+\end{tabular}}
+\end{table}

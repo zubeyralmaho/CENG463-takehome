@@ -1,0 +1,19 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Partition sizes and class proportions for seed 463 (60/20/20).}
+\label{tab:q1_partition_sizes}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+\textbf{Method} & \textbf{Partition} & \textbf{Rows} & \textbf{Share} & \textbf{Positives} & \textbf{Positive rate} & \textbf{Deviation (pp)} \\
+\midrule
+stratified & train & 24{,}705 & 0.6000 & 2{,}783 & 0.1126 & -0.0013 \\
+stratified & val & 8{,}235 & 0.2000 & 928 & 0.1127 & 0.0027 \\
+stratified & test & 8{,}236 & 0.2000 & 928 & 0.1127 & 0.0013 \\
+random & train & 24{,}705 & 0.6000 & 2{,}841 & 0.1150 & 0.2334 \\
+random & val & 8{,}235 & 0.2000 & 871 & 0.1058 & -0.6895 \\
+random & test & 8{,}236 & 0.2000 & 927 & 0.1126 & -0.0108 \\
+\bottomrule
+\end{tabular}}
+\end{table}

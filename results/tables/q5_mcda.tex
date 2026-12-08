@@ -1,0 +1,20 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\caption{Multi-criteria selection table (validation/CV evidence only). Criteria are min-max normalised (times on a log10 scale; cost and complexity reversed) and combined with the weights performance=0.35, robustness=0.20, interpretability=0.15, training\_cost=0.10, inference\_cost=0.10, implementation\_complexity=0.10 (src/q5\_mcda\_config.json).}
+\label{tab:q5_mcda}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrrrrrr}
+\toprule
+\textbf{Model} & \textbf{CV Macro-F1} & \textbf{Robustness (retention)} & \textbf{Interpretability (1-5)} & \textbf{Train time (s)} & \textbf{Inference (ms/1k)} & \textbf{Complexity (1-5)} & \textbf{Weighted score} & \textbf{Rank} \\
+\midrule
+RandomForest & 0.720 & 0.963 & 1 & 0.760 & 6.809 & 3 & 0.703 & 1 \\
+LogReg & 0.710 & 0.904 & 5 & 0.115 & 0.892 & 1 & 0.600 & 2 \\
+NaiveBayes & 0.705 & 0.962 & 4 & 0.126 & 1.877 & 2 & 0.557 & 3 \\
+DecisionTree & 0.712 & 0.891 & 4 & 0.153 & 1.140 & 1 & 0.556 & 4 \\
+AdaBoost & 0.717 & 0.915 & 2 & 21.715 & 27.027 & 4 & 0.412 & 5 \\
+kNN & 0.707 & 0.950 & 2 & 0.102 & 102.720 & 2 & 0.403 & 6 \\
+GradBoost & 0.719 & 0.893 & 1 & 16.352 & 4.780 & 4 & 0.386 & 7 \\
+\bottomrule
+\end{tabular}}
+\end{table}

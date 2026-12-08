@@ -1,0 +1,41 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\caption{Validation error rates of LogReg by input segment.}
+\label{tab:q2_error_segments}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+\textbf{Segment} & \textbf{Level} & \textbf{n} & \textbf{Pos. rate} & \textbf{FN rate (of yes)} & \textbf{FP rate (of no)} & \textbf{Error rate} \\
+\midrule
+poutcome & failure & 836 & 0.142 & 0.437 & 0.151 & 0.191 \\
+poutcome & nonexistent & 7{,}122 & 0.089 & 0.580 & 0.056 & 0.103 \\
+poutcome & success & 277 & 0.632 & 0.011 & 0.922 & 0.347 \\
+contact & cellular & 5{,}145 & 0.150 & 0.400 & 0.113 & 0.156 \\
+contact & telephone & 3{,}090 & 0.050 & 0.729 & 0.024 & 0.059 \\
+pdays\_contacted & before & 303 & 0.627 & 0.016 & 0.929 & 0.356 \\
+pdays\_contacted & never & 7{,}932 & 0.093 & 0.568 & 0.064 & 0.111 \\
+nr\_employed\_band & <5100 & 2{,}662 & 0.249 & 0.247 & 0.279 & 0.271 \\
+nr\_employed\_band & 5100-5200 & 2{,}332 & 0.038 & 0.932 & 0.003 & 0.038 \\
+nr\_employed\_band & >5200 & 3{,}241 & 0.054 & 1.000 & 0.000 & 0.054 \\
+age\_group & <=25 & 327 & 0.208 & 0.294 & 0.239 & 0.251 \\
+age\_group & 26-35 & 2{,}943 & 0.117 & 0.490 & 0.084 & 0.131 \\
+age\_group & 36-50 & 3{,}553 & 0.083 & 0.520 & 0.048 & 0.088 \\
+age\_group & 51-60 & 1{,}242 & 0.107 & 0.534 & 0.057 & 0.108 \\
+age\_group & >60 & 170 & 0.518 & 0.102 & 0.780 & 0.429 \\
+campaign\_band & 1 & 3{,}480 & 0.126 & 0.384 & 0.104 & 0.139 \\
+campaign\_band & 2-3 & 3{,}189 & 0.114 & 0.474 & 0.070 & 0.116 \\
+campaign\_band & >=4 & 1{,}566 & 0.080 & 0.643 & 0.035 & 0.084 \\
+month & apr & 510 & 0.178 & 0.352 & 0.224 & 0.247 \\
+month & aug & 1{,}149 & 0.105 & 0.488 & 0.090 & 0.132 \\
+month & dec & 34 & 0.441 & 0.000 & 1.000 & 0.559 \\
+month & jul & 1{,}455 & 0.096 & 0.664 & 0.027 & 0.088 \\
+month & jun & 1{,}077 & 0.102 & 0.400 & 0.071 & 0.105 \\
+month & mar & 109 & 0.532 & 0.000 & 0.980 & 0.459 \\
+month & may & 2{,}819 & 0.066 & 0.824 & 0.013 & 0.066 \\
+month & nov & 821 & 0.105 & 0.419 & 0.059 & 0.096 \\
+month & oct & 159 & 0.453 & 0.028 & 0.954 & 0.535 \\
+month & sep & 102 & 0.471 & 0.042 & 0.852 & 0.471 \\
+\bottomrule
+\end{tabular}}
+\end{table}

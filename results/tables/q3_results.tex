@@ -1,0 +1,20 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\caption{Regression results (USD). Tuning by 5-fold CV RMSE on the training partition; validation = held-out validation partition.}
+\label{tab:q3_results}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lp{3.2cm}rrrrrrr}
+\toprule
+\textbf{Model} & \textbf{Configuration} & \textbf{Train RMSE} & \textbf{CV RMSE} & \textbf{CV R2} & \textbf{Val MAE} & \textbf{Val RMSE} & \textbf{Val R2} & \textbf{Fit (s)} \\
+\midrule
+Dummy & -- & 116,016.682 & 116,005 +/- 2,163 & -0.000 & 91,214.079 & 114,997.855 & -0.000 & 0.035 \\
+OLS & -- & 69,057.131 & 69,336 +/- 1,388 & 0.642 & 49,493.404 & 68,310.245 & 0.647 & 0.017 \\
+Ridge & alpha=0.1778 & 69,057.279 & 69,336 +/- 1,385 & 0.642 & 49,492.052 & 68,306.020 & 0.647 & 0.015 \\
+Lasso & alpha=0.5623 & 69,057.138 & 69,336 +/- 1,387 & 0.642 & 49,493.041 & 68,309.249 & 0.647 & 0.020 \\
+kNN & n\_neighbors=10, weights=distance & 0.000 & 61,223 +/- 1,256 & 0.721 & 40,403.925 & 60,726.253 & 0.721 & 0.020 \\
+DecisionTree & max\_depth=15, min\_samples\_leaf=20 & 49,146.512 & 59,564 +/- 1,359 & 0.736 & 40,418.277 & 59,994.502 & 0.728 & 0.083 \\
+RandomForest & max\_depth=20, max\_features=0.6, min\_samples\_leaf=1 & 18,743.198 & 49,766 +/- 998 & 0.816 & 32,424.283 & 49,029.169 & 0.818 & 6.309 \\
+\bottomrule
+\end{tabular}}
+\end{table}

@@ -1,0 +1,25 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Validation residuals of RandomForest by segment (USD).}
+\label{tab:q3_residual_segments}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrrr}
+\toprule
+\textbf{Segment} & \textbf{Level} & \textbf{n} & \textbf{Mean residual} & \textbf{MAE} & \textbf{RMSE} \\
+\midrule
+capped & capped & 179 & 72,688 & 72,688 & 101,585 \\
+capped & not capped & 3{,}949 & -4,302 & 30,599 & 45,222 \\
+ocean\_proximity & <1H OCEAN & 1{,}831 & -1,112 & 34,000 & 49,861 \\
+ocean\_proximity & INLAND & 1{,}294 & -1,098 & 23,364 & 37,665 \\
+ocean\_proximity & ISLAND & 1 & -33,220 & 33,220 & 33,220 \\
+ocean\_proximity & NEAR BAY & 450 & -2,142 & 41,655 & 60,043 \\
+ocean\_proximity & NEAR OCEAN & 552 & 864 & 40,910 & 58,851 \\
+income\_band & (0, 2] & 480 & -1,153 & 26,743 & 50,484 \\
+income\_band & (2, 4] & 2{,}041 & -2,478 & 28,842 & 44,979 \\
+income\_band & (4, 6] & 1{,}132 & -1,635 & 37,411 & 51,611 \\
+income\_band & (6, 8] & 343 & 6,647 & 44,492 & 58,806 \\
+income\_band & (8, 16] & 132 & 9,118 & 34,359 & 52,874 \\
+\bottomrule
+\end{tabular}}
+\end{table}

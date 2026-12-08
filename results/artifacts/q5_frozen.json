@@ -1,0 +1,88 @@
+{
+  "frozen_at_utc": "2026-11-28T19:50:31+00:00",
+  "candidates": {
+    "LogReg": {
+      "C": 100,
+      "class_weight": null
+    },
+    "NaiveBayes": {
+      "alpha": 0.01,
+      "fit_prior": true,
+      "n_bins": 120,
+      "variant": "multinomial"
+    },
+    "kNN": {
+      "n_neighbors": 201,
+      "p": 1,
+      "weights": "uniform"
+    },
+    "DecisionTree": {
+      "ccp_alpha": 0.0001,
+      "class_weight": null,
+      "criterion": "entropy",
+      "max_depth": 10,
+      "min_samples_leaf": 50
+    },
+    "RandomForest": {
+      "class_weight": null,
+      "max_depth": 8,
+      "max_features": 0.3,
+      "min_samples_leaf": 5,
+      "n_estimators": 150
+    },
+    "AdaBoost": {
+      "balanced": false,
+      "base_depth": 4,
+      "learning_rate": 0.1,
+      "n_estimators": 700
+    },
+    "GradBoost": {
+      "balanced": true,
+      "learning_rate": 0.01,
+      "max_depth": 4,
+      "n_estimators": 700,
+      "subsample": 0.8
+    }
+  },
+  "baseline": "Dummy (most_frequent)",
+  "selected_model": "RandomForest",
+  "selection_rule": "highest weighted multi-criteria score with the default weights in q5_mcda_config.json (computed from CV / validation evidence only)",
+  "decision_threshold": "chosen by 5-fold stratified CV on the fitting data (max Macro-F1 over 0.02..0.98)",
+  "validation_thresholds": {
+    "Dummy": 0.5,
+    "LogReg": 0.23,
+    "NaiveBayes": 0.9,
+    "kNN": 0.22,
+    "DecisionTree": 0.31,
+    "RandomForest": 0.27,
+    "AdaBoost": 0.37,
+    "GradBoost": 0.71
+  },
+  "final_training_data": "training + validation partitions (frozen hyper-parameters)",
+  "mcda_config_sha256": "08e85322beeec09f1622b4b90a0e46dd33b1b9c8446df0a0d25ff2d53444ab94",
+  "top_two_by_cv": {
+    "top": "RandomForest",
+    "second": "GradBoost"
+  },
+  "features": [
+    "age",
+    "campaign",
+    "pdays",
+    "previous",
+    "emp.var.rate",
+    "cons.price.idx",
+    "cons.conf.idx",
+    "euribor3m",
+    "nr.employed",
+    "job",
+    "marital",
+    "education",
+    "default",
+    "housing",
+    "loan",
+    "contact",
+    "month",
+    "day_of_week",
+    "poutcome"
+  ]
+}

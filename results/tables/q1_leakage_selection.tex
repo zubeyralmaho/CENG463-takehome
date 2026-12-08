@@ -1,0 +1,18 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\caption{Leakage demonstration 2: scaling + SelectKBest(k=20) fitted on all rows before CV (INVALID) vs inside each training fold (VALID). 1000 pure-noise columns added; mean +/- s.d. over 10 subsamples.}
+\label{tab:q1_leakage_selection}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrrrrr}
+\toprule
+\textbf{n (training rows)} & \textbf{VALID CV ROC-AUC} & \textbf{INVALID CV ROC-AUC} & \textbf{Held-out ROC-AUC} & \textbf{VALID CV Macro-F1} & \textbf{INVALID CV Macro-F1} & \textbf{Held-out Macro-F1} & \textbf{Noise feats in top-20} \\
+\midrule
+100 & 0.617 +/- 0.190 & 0.978 +/- 0.021 & 0.594 +/- 0.055 & 0.544 & 0.863 & 0.542 & 15.500 \\
+250 & 0.559 +/- 0.092 & 0.890 +/- 0.048 & 0.642 +/- 0.032 & 0.548 & 0.729 & 0.571 & 11.100 \\
+500 & 0.650 +/- 0.069 & 0.834 +/- 0.034 & 0.696 +/- 0.035 & 0.566 & 0.654 & 0.590 & 7.900 \\
+1{,}000 & 0.732 +/- 0.050 & 0.811 +/- 0.029 & 0.752 +/- 0.022 & 0.613 & 0.649 & 0.619 & 4.600 \\
+2{,}500 & 0.784 +/- 0.018 & 0.789 +/- 0.015 & 0.789 +/- 0.007 & 0.666 & 0.670 & 0.670 & 0.200 \\
+\bottomrule
+\end{tabular}}
+\end{table}

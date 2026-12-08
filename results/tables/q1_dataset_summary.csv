@@ -1,0 +1,15 @@
+Property,Value
+Source,"UCI Bank Marketing, bank-additional-full.csv (Moro et al., 2014)"
+Domain / unit,"Portuguese bank telemarketing calls, May 2008 - Nov 2010; one row = one call"
+Target,y: client subscribed a term deposit (yes/no)
+Rows (raw),"41,188"
+Exact duplicate rows (removed),12
+Rows after de-duplication,"41,176"
+Rows sharing identical inputs (w/o duration),"3,731"
+  of which groups with conflicting labels,237
+Input columns (raw),"20 (10 numeric incl. duration, 10 categorical)"
+Inputs used by valid models,"19 (9 numeric, 10 categorical)"
+NaN cells (raw file),0
+Class 'no',"36,548 (88.7%)"
+Class 'yes',"4,640 (11.3%)"
+Majority-class accuracy,0.887

@@ -1,0 +1,19 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\caption{Random forest: effect of max\_features on tree correlation (mean pairwise Pearson correlation of 150 trees' validation probabilities) and accuracy (other settings: class\_weight=None, max\_depth=8, min\_samples\_leaf=5, n\_estimators=150).}
+\label{tab:q4_rf_correlation}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrrr}
+\toprule
+\textbf{max\_features (of 63)} & \textbf{Train PR-AUC} & \textbf{Val PR-AUC} & \textbf{Mean tree corr.} & \textbf{Mean single-tree ROC-AUC} & \textbf{Forest ROC-AUC} \\
+\midrule
+1 & 0.467 & 0.447 & -- & 0.689 & 0.791 \\
+3 & 0.503 & 0.465 & 0.709 & 0.751 & 0.798 \\
+8 & 0.537 & 0.469 & 0.811 & 0.774 & 0.804 \\
+16 & 0.558 & 0.474 & 0.815 & 0.777 & 0.806 \\
+32 & 0.571 & 0.470 & 0.804 & 0.776 & 0.807 \\
+63 & 0.580 & 0.466 & 0.792 & 0.772 & 0.807 \\
+\bottomrule
+\end{tabular}}
+\end{table}

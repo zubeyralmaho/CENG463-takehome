@@ -1,0 +1,21 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\caption{Root-to-leaf decision paths of the depth-3 tree (validation Macro-F1 of this small tree: 0.625). One-hot columns are 0/1.}
+\label{tab:q4_tree_paths}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{rp{7.5cm}rrrrl}
+\toprule
+\textbf{Leaf} & \textbf{Path} & \textbf{Train n} & \textbf{Train yes-rate} & \textbf{Val n} & \textbf{Val yes-rate} & \textbf{Predicted} \\
+\midrule
+3 & nr.employed <= 5.09e+03 AND missingindicator\_pdays <= 0.5 AND nr.employed <= 5.02e+03 & 584 & 0.741 & 204 & 0.730 & yes \\
+4 & nr.employed <= 5.09e+03 AND missingindicator\_pdays <= 0.5 AND nr.employed > 5.02e+03 & 168 & 0.571 & 45 & 0.556 & yes \\
+6 & nr.employed <= 5.09e+03 AND missingindicator\_pdays > 0.5 AND contact\_telephone <= 0.5 & 1{,}894 & 0.383 & 592 & 0.429 & no \\
+7 & nr.employed <= 5.09e+03 AND missingindicator\_pdays > 0.5 AND contact\_telephone > 0.5 & 361 & 0.219 & 114 & 0.254 & no \\
+10 & nr.employed > 5.09e+03 AND cons.conf.idx <= -46.6 AND euribor3m <= 1.37 & 182 & 0.484 & 45 & 0.333 & no \\
+11 & nr.employed > 5.09e+03 AND cons.conf.idx <= -46.6 AND euribor3m > 1.37 & 1{,}466 & 0.188 & 483 & 0.164 & no \\
+13 & nr.employed > 5.09e+03 AND cons.conf.idx > -46.6 AND month\_oct <= 0.5 & 20{,}006 & 0.053 & 6{,}738 & 0.055 & no \\
+14 & nr.employed > 5.09e+03 AND cons.conf.idx > -46.6 AND month\_oct > 0.5 & 44 & 0.659 & 14 & 0.500 & yes \\
+\bottomrule
+\end{tabular}}
+\end{table}

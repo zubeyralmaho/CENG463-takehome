@@ -1,0 +1,7 @@
+Level,Rows,Method,P(absent from train),P(unseen level at val/test)
+education=illiterate,18,stratified,0.0,0.0
+default=yes,3,stratified,0.07,0.07
+month=dec,182,stratified,0.0,0.0
+education=illiterate,18,random,0.0,0.0
+default=yes,3,random,0.059,0.059
+month=dec,182,random,0.0,0.0

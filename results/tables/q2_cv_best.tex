@@ -1,0 +1,17 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\caption{Selected configuration per model family (5-fold CV on the training partition, mean +/- s.d. over folds; Macro-F1 and accuracy at the default threshold 0.5).}
+\label{tab:q2_cv_best}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lp{5cm}rrrr}
+\toprule
+\textbf{Model} & \textbf{Selected configuration} & \textbf{CV PR-AUC (selection)} & \textbf{CV ROC-AUC} & \textbf{CV Macro-F1 @0.5} & \textbf{CV Accuracy @0.5} \\
+\midrule
+Dummy & most\_frequent & 0.113 +/- 0.000 & 0.500 +/- 0.000 & 0.470 +/- 0.000 & 0.887 +/- 0.000 \\
+LogReg & C=100, class\_weight=None & 0.457 +/- 0.024 & 0.793 +/- 0.011 & 0.653 +/- 0.009 & 0.901 +/- 0.003 \\
+NaiveBayes & alpha=0.01, fit\_prior=True, n\_bins=120, variant=multinomial & 0.439 +/- 0.027 & 0.793 +/- 0.010 & 0.696 +/- 0.009 & 0.849 +/- 0.006 \\
+kNN & n\_neighbors=201, p=1, weights=uniform & 0.448 +/- 0.028 & 0.787 +/- 0.010 & 0.625 +/- 0.008 & 0.900 +/- 0.002 \\
+\bottomrule
+\end{tabular}}
+\end{table}

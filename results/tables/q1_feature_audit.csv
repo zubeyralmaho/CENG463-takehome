@@ -1,0 +1,21 @@
+Feature,Type,Unique,NaN,'unknown',Range / levels,Centre / mode,Audit flags
+age,numeric,78,0,--,17 to 98,median 38; skew 0.8,heavy tail: 1.1% beyond 1.5 IQR
+job,categorical,12,0,330 (0.8%),12 levels,top 'admin.' 25.3%,'unknown' kept as own level
+marital,categorical,4,0,80 (0.2%),4 levels,top 'married' 60.5%,'unknown' kept as own level
+education,categorical,8,0,"1,731 (4.2%)",8 levels,top 'university.degree' 29.5%,'unknown' kept as own level; rare: illiterate=18
+default,categorical,3,0,"8,597 (20.9%)",3 levels,top 'no' 79.1%,'unknown' kept as own level; rare: yes=3
+housing,categorical,3,0,990 (2.4%),3 levels,top 'yes' 52.4%,'unknown' kept as own level
+loan,categorical,3,0,990 (2.4%),3 levels,top 'no' 82.4%,'unknown' kept as own level
+contact,categorical,2,0,0,2 levels,top 'cellular' 63.5%,
+month,categorical,10,0,0,10 levels,top 'may' 33.4%,
+day_of_week,categorical,5,0,0,5 levels,top 'thu' 20.9%,
+duration,numeric,1544,0,--,0 to 4918,median 180; skew 3.3,"post-outcome (known after call): excluded, used only in leakage demo; 4 rows with duration=0 are all 'no'; heavy tail: 7.2% beyond 1.5 IQR"
+campaign,numeric,42,0,--,1 to 56,median 2; skew 4.8,heavy tail: 5.8% beyond 1.5 IQR
+pdays,numeric,27,0,--,0 to 999,median 999; skew -4.9,999 sentinel = never contacted (96.3%) -> NaN + indicator
+previous,numeric,8,0,--,0 to 7,median 0; skew 3.8,
+poutcome,categorical,3,0,0,3 levels,top 'nonexistent' 86.3%,
+emp.var.rate,numeric,10,0,--,-3.4 to 1.4,median 1.1; skew -0.7,"|r|>0.9 with euribor3m, nr.employed"
+cons.price.idx,numeric,26,0,--,92.201 to 94.767,median 93.749; skew -0.2,
+cons.conf.idx,numeric,26,0,--,-50.8 to -26.9,median -41.8; skew 0.3,heavy tail: 1.1% beyond 1.5 IQR
+euribor3m,numeric,316,0,--,0.634 to 5.045,median 4.857; skew -0.7,"|r|>0.9 with emp.var.rate, nr.employed"
+nr.employed,numeric,11,0,--,4963.6 to 5228.1,median 5191; skew -1.0,"|r|>0.9 with emp.var.rate, euribor3m"

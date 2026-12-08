@@ -1,0 +1,18 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\caption{Trees, ensembles and the Q2 reference on the validation partition (deployed form: selected configuration + threshold tuned by 5-fold CV on the training partition). Fit time = one refit on the full training partition (24,705 rows; excludes the threshold search); inference = validation partition. Hardware: see Table~\ref{tab:environment}.}
+\label{tab:q4_comparison}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrrrrrrrr}
+\toprule
+\textbf{Model} & \textbf{CV PR-AUC} & \textbf{Threshold} & \textbf{Val Macro-F1} & \textbf{Val Accuracy} & \textbf{Val PR-AUC} & \textbf{Val ROC-AUC} & \textbf{Train Macro-F1} & \textbf{Train PR-AUC} & \textbf{Fit time (s)} & \textbf{Inference (ms / 1k rows)} \\
+\midrule
+DecisionTree & 0.444 +/- 0.025 & 0.310 & 0.715 & 0.891 & 0.440 & 0.805 & 0.729 & 0.500 & 0.142 & 2.095 \\
+RandomForest & 0.474 +/- 0.022 & 0.270 & 0.724 & 0.886 & 0.473 & 0.805 & 0.735 & 0.560 & 0.394 & 5.218 \\
+AdaBoost & 0.474 +/- 0.023 & 0.370 & 0.723 & 0.889 & 0.480 & 0.810 & 0.726 & 0.504 & 22.019 & 47.395 \\
+GradBoost & 0.477 +/- 0.025 & 0.710 & 0.722 & 0.885 & 0.478 & 0.811 & 0.736 & 0.528 & 15.664 & 10.491 \\
+LogReg (Q2 ref.) & 0.457 +/- 0.024 & 0.230 & 0.719 & 0.880 & 0.464 & 0.798 & 0.715 & 0.465 & 0.108 & 1.783 \\
+\bottomrule
+\end{tabular}}
+\end{table}

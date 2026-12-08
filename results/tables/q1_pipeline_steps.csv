@@ -1,0 +1,4 @@
+Pipeline,Used by,Numeric,Categorical,Output dim
+linear,"LogReg, kNN, GaussianNB",median impute + missing indicator (pdays) -> StandardScaler,one-hot; levels < 20 training rows and unseen levels -> 'infrequent',63
+binned,Bernoulli/Multinomial NB,median impute -> quantile bins (one-hot) + pdays missing indicator,one-hot; levels < 20 training rows and unseen levels -> 'infrequent',109
+tree,"DecisionTree, RF, AdaBoost, GradBoost",median impute + missing indicator; no scaling,one-hot; levels < 20 training rows and unseen levels -> 'infrequent',63

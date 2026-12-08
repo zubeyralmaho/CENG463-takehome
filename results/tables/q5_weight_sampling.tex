@@ -1,0 +1,20 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Share of 10,000 random weight vectors under which each model ranks first.}
+\label{tab:q5_weight_sampling}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrr}
+\toprule
+\textbf{Model} & \textbf{uniform Dirichlet(1,...,1)} & \textbf{Dirichlet centred on defaults (20 w)} \\
+\midrule
+LogReg & 0.572 & 0.228 \\
+NaiveBayes & 0.240 & 0.056 \\
+kNN & 0.000 & 0.000 \\
+DecisionTree & 0.015 & 0.001 \\
+RandomForest & 0.173 & 0.715 \\
+AdaBoost & 0.000 & 0.000 \\
+GradBoost & 0.000 & 0.000 \\
+\bottomrule
+\end{tabular}}
+\end{table}

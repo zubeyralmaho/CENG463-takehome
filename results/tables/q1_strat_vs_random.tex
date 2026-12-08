@@ -1,0 +1,19 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Class-proportion deviation of each partition from the full-sample positive rate over 1000 split seeds (pp = percentage points).}
+\label{tab:q1_strat_vs_random}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrrrrr}
+\toprule
+\textbf{n} & \textbf{Method} & \textbf{Mean |dev| train (pp)} & \textbf{Mean |dev| val (pp)} & \textbf{Mean |dev| test (pp)} & \textbf{95th pct |dev| test (pp)} & \textbf{Max |dev| test (pp)} & \textbf{Splits with test positives off by >25\%} \\
+\midrule
+41{,}176 & stratified & 0.001 & 0.003 & 0.001 & 0.001 & 0.001 & 0.000 \\
+41{,}176 & random & 0.102 & 0.248 & 0.255 & 0.608 & 0.948 & 0.000 \\
+1{,}000 & stratified & 0.084 & 0.249 & 0.200 & 0.200 & 0.200 & 0.000 \\
+1{,}000 & random & 0.642 & 1.551 & 1.597 & 3.800 & 6.700 & 0.141 \\
+300 & stratified & 0.222 & 0.333 & 0.333 & 0.333 & 0.333 & 0.000 \\
+300 & random & 1.222 & 2.922 & 2.886 & 7.000 & 13.667 & 0.474 \\
+\bottomrule
+\end{tabular}}
+\end{table}

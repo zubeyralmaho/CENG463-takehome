@@ -1,0 +1,8 @@
+Model,"uniform Dirichlet(1,...,1)",Dirichlet centred on defaults (20 w)
+LogReg,0.5716,0.2278
+NaiveBayes,0.24,0.0558
+kNN,0.0003,0.0
+DecisionTree,0.0154,0.0012
+RandomForest,0.1727,0.7152
+AdaBoost,0.0,0.0
+GradBoost,0.0,0.0

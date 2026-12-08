@@ -1,0 +1,30 @@
+{
+  "best_params": {
+    "Dummy": {},
+    "OLS": {},
+    "Ridge": {
+      "alpha": 0.1778
+    },
+    "Lasso": {
+      "alpha": 0.5623
+    },
+    "kNN": {
+      "n_neighbors": 10,
+      "weights": "distance"
+    },
+    "DecisionTree": {
+      "max_depth": 15,
+      "min_samples_leaf": 20
+    },
+    "RandomForest": {
+      "max_depth": 20,
+      "max_features": 0.6,
+      "min_samples_leaf": 1
+    }
+  },
+  "one_se_alpha": {
+    "Ridge": 316.2278,
+    "Lasso": 1000.0
+  },
+  "selection_rule": "min mean 5-fold CV RMSE on training partition"
+}

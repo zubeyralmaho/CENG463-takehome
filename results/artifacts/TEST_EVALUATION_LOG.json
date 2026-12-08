@@ -1,0 +1,12 @@
+{
+  "evaluated_at_utc": "2026-11-28T19:50:34+00:00",
+  "q5_frozen_sha256": "2aad781a3b7b0f441aad6a9710f2f0717123145733e513c6f4ee6a7ee2ac2b57",
+  "q3_best_sha256": "d8b50458cac0442944688f86d8755947a4902cc2a94b3167946a83b90a51c3d9",
+  "classification": {
+    "selected_model": "RandomForest",
+    "n_test": 8236
+  },
+  "regression": {
+    "n_test": 4128
+  }
+}

@@ -1,0 +1,21 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Per-class precision, recall and F1 on the validation partition.}
+\label{tab:q2_per_class}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrrr}
+\toprule
+\textbf{Model} & \textbf{Class} & \textbf{Precision} & \textbf{Recall} & \textbf{F1} & \textbf{Support} \\
+\midrule
+Dummy & no & 0.887 & 1.000 & 0.940 & 7{,}307 \\
+Dummy & yes & 0.000 & 0.000 & 0.000 & 928 \\
+LogReg & no & 0.941 & 0.923 & 0.932 & 7{,}307 \\
+LogReg & yes & 0.472 & 0.545 & 0.506 & 928 \\
+NaiveBayes & no & 0.942 & 0.916 & 0.929 & 7{,}307 \\
+NaiveBayes & yes & 0.458 & 0.556 & 0.502 & 928 \\
+kNN & no & 0.942 & 0.916 & 0.929 & 7{,}307 \\
+kNN & yes & 0.456 & 0.555 & 0.501 & 928 \\
+\bottomrule
+\end{tabular}}
+\end{table}

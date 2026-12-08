@@ -1,0 +1,20 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\caption{Frozen candidates (selected in Q2/Q4 by CV Macro-F1; not re-tuned).}
+\label{tab:q5_candidates}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lp{11cm}}
+\toprule
+\textbf{Candidate} & \textbf{Frozen configuration} \\
+\midrule
+LogReg & C=100, class\_weight=None \\
+NaiveBayes & alpha=0.01, fit\_prior=True, n\_bins=120, variant=multinomial \\
+kNN & n\_neighbors=201, p=1, weights=uniform \\
+DecisionTree & ccp\_alpha=0.0001, class\_weight=None, criterion=entropy, max\_depth=10, min\_samples\_leaf=50 \\
+RandomForest & class\_weight=None, max\_depth=8, max\_features=0.3, min\_samples\_leaf=5, n\_estimators=150 \\
+AdaBoost & balanced=False, base\_depth=4, learning\_rate=0.1, n\_estimators=700 \\
+GradBoost & balanced=True, learning\_rate=0.01, max\_depth=4, n\_estimators=700, subsample=0.8 \\
+\bottomrule
+\end{tabular}}
+\end{table}

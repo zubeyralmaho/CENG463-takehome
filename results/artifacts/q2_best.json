@@ -1,0 +1,22 @@
+{
+  "best_params": {
+    "Dummy": {},
+    "LogReg": {
+      "C": 100,
+      "class_weight": null
+    },
+    "NaiveBayes": {
+      "alpha": 0.01,
+      "fit_prior": true,
+      "n_bins": 120,
+      "variant": "multinomial"
+    },
+    "kNN": {
+      "n_neighbors": 201,
+      "p": 1,
+      "weights": "uniform"
+    }
+  },
+  "finalised_candidate": "LogReg",
+  "selection_rule": "max mean 5-fold CV PR-AUC on training partition; threshold by 5-fold CV (max Macro-F1) on the training partition"
+}

@@ -1,0 +1,25 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\caption{Coefficient stability of the correlated predictors over 200 bootstrap resamples of the training partition (preprocessing fixed).}
+\label{tab:q3_coef_bootstrap}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrr}
+\toprule
+\textbf{Feature} & \textbf{Model} & \textbf{Mean coef} & \textbf{Bootstrap s.d.} & \textbf{Share of zeros} \\
+\midrule
+households & Lasso 1-SE & 24,422.96 & 6,670.07 & 0.00 \\
+households & OLS & 33,491.84 & 7,759.33 & 0.00 \\
+households & Ridge 1-SE & 25,619.49 & 3,422.30 & 0.00 \\
+population & Lasso 1-SE & -36,013.49 & 5,386.87 & 0.00 \\
+population & OLS & -44,624.42 & 7,205.83 & 0.00 \\
+population & Ridge 1-SE & -36,550.13 & 4,561.04 & 0.00 \\
+total\_bedrooms & Lasso 1-SE & 17,803.50 & 4,050.45 & 0.00 \\
+total\_bedrooms & OLS & 28,597.41 & 5,434.89 & 0.00 \\
+total\_bedrooms & Ridge 1-SE & 22,894.05 & 2,385.39 & 0.00 \\
+total\_rooms & Lasso 1-SE & -15.21 & 142.09 & 0.98 \\
+total\_rooms & OLS & -11,943.50 & 3,500.00 & 0.00 \\
+total\_rooms & Ridge 1-SE & -5,591.17 & 2,055.44 & 0.00 \\
+\bottomrule
+\end{tabular}}
+\end{table}

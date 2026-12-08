@@ -1,0 +1,20 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Q3 final evaluation on the untouched housing test partition (n = 4,128; frozen hyper-parameters refitted on training + validation; USD).}
+\label{tab:q3_test_results}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrr}
+\toprule
+\textbf{Model} & \textbf{Test MAE} & \textbf{Test RMSE} & \textbf{Test R2} \\
+\midrule
+Dummy & 90,311.269 & 113,903.688 & -0.000 \\
+OLS & 49,644.579 & 68,235.207 & 0.641 \\
+Ridge & 49,645.172 & 68,235.267 & 0.641 \\
+Lasso & 49,644.904 & 68,235.219 & 0.641 \\
+kNN & 39,712.530 & 59,134.343 & 0.730 \\
+DecisionTree & 37,835.686 & 57,428.180 & 0.746 \\
+RandomForest & 31,304.379 & 48,434.313 & 0.819 \\
+\bottomrule
+\end{tabular}}
+\end{table}

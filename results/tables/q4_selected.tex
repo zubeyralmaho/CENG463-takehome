@@ -1,0 +1,18 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\caption{Configurations selected by 5-fold CV for Q4.}
+\label{tab:q4_selected}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lp{10cm}}
+\toprule
+\textbf{Model} & \textbf{Selected configuration (max CV PR-AUC)} \\
+\midrule
+DecisionTree & ccp\_alpha=0.0001, class\_weight=None, criterion=entropy, max\_depth=10, min\_samples\_leaf=50 \\
+RandomForest & class\_weight=None, max\_depth=8, max\_features=0.3, min\_samples\_leaf=5, n\_estimators=150 \\
+AdaBoost & balanced=False, base\_depth=4, learning\_rate=0.1, n\_estimators=700 \\
+GradBoost & balanced=True, learning\_rate=0.01, max\_depth=4, n\_estimators=700, subsample=0.8 \\
+LogReg & C=100, class\_weight=None \\
+\bottomrule
+\end{tabular}}
+\end{table}

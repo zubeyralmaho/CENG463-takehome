@@ -1,0 +1,22 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\caption{California Housing audit (training partition, n = 12,384). 'Rows at max' reveals censoring (target cap 500,001; age cap 52).}
+\label{tab:q3_audit}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrrrrr}
+\toprule
+\textbf{Variable} & \textbf{Missing} & \textbf{Min} & \textbf{Median} & \textbf{Max} & \textbf{Skew} & \textbf{Share beyond 1.5 IQR} & \textbf{Rows at max} \\
+\midrule
+longitude & 0 & -124 & -118 & -114 & -0.295 & 0 & 1 \\
+latitude & 0 & 32.5 & 34.3 & 42 & 0.464 & 0 & 1 \\
+housing\_median\_age & 0 & 1 & 29 & 52 & 0.0579 & 0 & 826 \\
+total\_rooms & 0 & 2 & 2.12e+03 & 3.93e+04 & 4.34 & 0.0634 & 1 \\
+total\_bedrooms & 126 & 2 & 433 & 6.21e+03 & 3.37 & 0.0627 & 1 \\
+population & 0 & 6 & 1.16e+03 & 3.57e+04 & 5.36 & 0.0582 & 1 \\
+households & 0 & 2 & 409 & 5.36e+03 & 3.39 & 0.06 & 1 \\
+median\_income & 0 & 0.5 & 3.54 & 15 & 1.63 & 0.0347 & 27 \\
+median\_house\_value & 0 & 2.25e+04 & 1.8e+05 & 5e+05 & 0.985 & 0.0542 & 608 \\
+\bottomrule
+\end{tabular}}
+\end{table}

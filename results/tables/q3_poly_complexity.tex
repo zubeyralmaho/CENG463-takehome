@@ -1,0 +1,17 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Polynomial-degree complexity study (OLS on standardised inputs; USD).}
+\label{tab:q3_poly_complexity}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrrr}
+\toprule
+\textbf{Degree} & \textbf{Features} & \textbf{Train RMSE} & \textbf{CV RMSE} & \textbf{CV s.d.} & \textbf{Validation RMSE} \\
+\midrule
+1 & 13 & 69,057 & 69,336 & 1,388 & 68,310 \\
+2 & 104 & 61,428 & 85,645 & 44,421 & 62,547 \\
+3 & 559 & 53,235 & 365,700 & 579,611 & 71,524 \\
+4 & 2,379 & 49,588 & 4,115,609 & 7,905,011 & 166,748 \\
+\bottomrule
+\end{tabular}}
+\end{table}

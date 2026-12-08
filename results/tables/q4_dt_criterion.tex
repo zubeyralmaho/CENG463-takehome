@@ -1,0 +1,15 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\caption{Gini vs entropy: best configuration per criterion (scikit-learn's 'log\_loss' criterion is identical to 'entropy'). Val Macro-F1 uses the CV-tuned threshold.}
+\label{tab:q4_dt_criterion}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lp{5.5cm}rrrrr}
+\toprule
+\textbf{Criterion} & \textbf{Best configuration} & \textbf{CV PR-AUC} & \textbf{CV-train PR-AUC} & \textbf{Val PR-AUC} & \textbf{Val Macro-F1} & \textbf{Threshold} \\
+\midrule
+gini & ccp\_alpha=0.0, class\_weight=balanced, max\_depth=12, min\_samples\_leaf=50 & 0.444 +/- 0.024 & 0.510 & 0.434 & 0.710 & 0.720 \\
+entropy & ccp\_alpha=0.0001, class\_weight=None, max\_depth=10, min\_samples\_leaf=50 & 0.444 +/- 0.025 & 0.497 & 0.440 & 0.715 & 0.310 \\
+\bottomrule
+\end{tabular}}
+\end{table}

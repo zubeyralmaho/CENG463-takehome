@@ -1,0 +1,16 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\caption{Preprocessing pipelines (all fitted on training data / training folds only).}
+\label{tab:q1_pipeline_steps}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{llp{4.5cm}p{4cm}r}
+\toprule
+\textbf{Pipeline} & \textbf{Used by} & \textbf{Numeric} & \textbf{Categorical} & \textbf{Output dim} \\
+\midrule
+linear & LogReg, kNN, GaussianNB & median impute + missing indicator (pdays) -> StandardScaler & one-hot; levels < 20 training rows and unseen levels -> 'infrequent' & 63 \\
+binned & Bernoulli/Multinomial NB & median impute -> quantile bins (one-hot) + pdays missing indicator & one-hot; levels < 20 training rows and unseen levels -> 'infrequent' & 109 \\
+tree & DecisionTree, RF, AdaBoost, GradBoost & median impute + missing indicator; no scaling & one-hot; levels < 20 training rows and unseen levels -> 'infrequent' & 63 \\
+\bottomrule
+\end{tabular}}
+\end{table}

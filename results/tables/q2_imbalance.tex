@@ -1,0 +1,22 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\caption{Class-imbalance interventions (validation partition). FN = missed subscribers, FP = non-subscribers predicted 'yes'.}
+\label{tab:q2_imbalance}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{llrrrrrrr}
+\toprule
+\textbf{Model} & \textbf{Condition} & \textbf{Accuracy} & \textbf{Macro-F1} & \textbf{Recall no} & \textbf{Recall yes} & \textbf{Precision yes} & \textbf{FN} & \textbf{FP} \\
+\midrule
+LogReg & none (class\_weight=None) @0.5 & 0.900 & 0.642 & 0.985 & 0.227 & 0.659 & 717 & 109 \\
+LogReg & class\_weight=balanced @0.5 & 0.835 & 0.681 & 0.862 & 0.622 & 0.364 & 351 & 1{,}007 \\
+LogReg & selected config + CV-tuned threshold (0.23) & 0.880 & 0.719 & 0.923 & 0.545 & 0.472 & 422 & 565 \\
+NaiveBayes & none (fitted class prior) @0.5 & 0.853 & 0.698 & 0.885 & 0.602 & 0.400 & 369 & 838 \\
+NaiveBayes & uniform class prior @0.5 & 0.820 & 0.670 & 0.842 & 0.647 & 0.341 & 328 & 1{,}157 \\
+NaiveBayes & selected config + CV-tuned threshold (0.90) & 0.876 & 0.716 & 0.916 & 0.556 & 0.458 & 412 & 611 \\
+kNN & none (all training rows) @0.5 & 0.899 & 0.623 & 0.989 & 0.192 & 0.690 & 750 & 80 \\
+kNN & training-only under-sampling 1:1 @0.5 & 0.814 & 0.664 & 0.835 & 0.648 & 0.332 & 327 & 1{,}207 \\
+kNN & selected config + CV-tuned threshold (0.22) & 0.875 & 0.715 & 0.916 & 0.555 & 0.456 & 413 & 614 \\
+\bottomrule
+\end{tabular}}
+\end{table}

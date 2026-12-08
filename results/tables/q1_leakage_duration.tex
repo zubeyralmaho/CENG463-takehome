@@ -1,0 +1,16 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\caption{Leakage demonstration 1: post-outcome feature. Logistic regression (C=1, balanced), 5-fold CV on the training partition and validation partition.}
+\label{tab:q1_leakage_duration}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+\textbf{Procedure} & \textbf{CV macro\_f1} & \textbf{CV roc\_auc} & \textbf{CV pr\_auc} & \textbf{Val macro\_f1} & \textbf{Val roc\_auc} & \textbf{Val pr\_auc} \\
+\midrule
+VALID: without duration & 0.679 +/- 0.010 & 0.794 +/- 0.011 & 0.454 +/- 0.025 & 0.681 & 0.800 & 0.462 \\
+INVALID: with post-outcome 'duration' & 0.750 +/- 0.008 & 0.937 +/- 0.003 & 0.594 +/- 0.015 & 0.762 & 0.938 & 0.585 \\
+INVALID model, duration unavailable at prediction time & -- & -- & -- & 0.719 & 0.792 & 0.444 \\
+\bottomrule
+\end{tabular}}
+\end{table}

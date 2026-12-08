@@ -1,0 +1,3 @@
+Criterion,Best configuration,CV PR-AUC,CV-train PR-AUC,Val PR-AUC,Val Macro-F1,Threshold
+gini,"ccp_alpha=0.0, class_weight=balanced, max_depth=12, min_samples_leaf=50",0.444 +/- 0.024,0.5104992220624495,0.43378599971070253,0.7102895805744223,0.72
+entropy,"ccp_alpha=0.0001, class_weight=None, max_depth=10, min_samples_leaf=50",0.444 +/- 0.025,0.49725202307738003,0.4404006422743624,0.7152838595101556,0.31

@@ -1,0 +1,33 @@
+{
+  "best_params": {
+    "DecisionTree": {
+      "ccp_alpha": 0.0001,
+      "class_weight": null,
+      "criterion": "entropy",
+      "max_depth": 10,
+      "min_samples_leaf": 50
+    },
+    "RandomForest": {
+      "class_weight": null,
+      "max_depth": 8,
+      "max_features": 0.3,
+      "min_samples_leaf": 5,
+      "n_estimators": 150
+    },
+    "AdaBoost": {
+      "balanced": false,
+      "base_depth": 4,
+      "learning_rate": 0.1,
+      "n_estimators": 700
+    },
+    "GradBoost": {
+      "balanced": true,
+      "learning_rate": 0.01,
+      "max_depth": 4,
+      "n_estimators": 700,
+      "subsample": 0.8
+    }
+  },
+  "reference": "LogReg",
+  "selection_rule": "max mean 5-fold CV PR-AUC on training partition; threshold by 5-fold CV (max Macro-F1) on the training partition"
+}
